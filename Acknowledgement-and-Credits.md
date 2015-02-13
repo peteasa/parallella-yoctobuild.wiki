@@ -1,4 +1,4 @@
-[[Home]] / Acknowledgement and Credits
+<sup>[[Home]] / Acknowledgement and Credits</sup>
 
 I would like to thank all the contributors to this project and many others who have made suggestions.
 
