@@ -1,1 +1,1 @@
-| [[Home]] | [[About]] | [[Troubleshooting|Troubleshooting notes]] | [[Acknowledgement and Credits]] |
+| [[Home]] | [[About]] | [[Troubleshooting|Troubleshooting notes]] | [[Developers|Developer notes]] | [[Acknowledgement and Credits]] |
