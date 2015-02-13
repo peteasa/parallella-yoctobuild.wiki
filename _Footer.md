@@ -1,1 +1,1 @@
- [[Home]] | [[About|parallella-yoctobuild-overview]] | [[Troubleshooting|Troubleshooting-notes]] | [[Developers|Developer-notes]] | [[Credits|Acknowledgement-and-Credits]] 
+ [[Home]] | [[About|parallella-yoctobuild-overview]] | [[Troubleshooting|Troubleshooting-notes]] | [[Developers|Developer-notes]] | [[Credits|Acknowledgement-and-Credits]]

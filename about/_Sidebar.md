@@ -7,4 +7,4 @@
 - [Yocto overview](https://www.yoctoproject.org/about)
 
 **Credits**
-- [[Acknowledgements and Credits|Acknowledgements-and-Credits]]
+- [Acknowledgements and Credits](Acknowledgements-and-Credits)
