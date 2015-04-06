@@ -9,7 +9,10 @@ First try to update all the submodules to the latest.  Navigate to the parallell
 ```bash
 git submodule foreach git fetch --all
 git pull
+git submodule init
+git submodule update
 ```
+If you have made local changes then these commands may not all work so check the output and take appropriate action.
 
 ### Look at the output from the bitbake command
 
