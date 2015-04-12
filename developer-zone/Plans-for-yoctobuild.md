@@ -6,24 +6,29 @@ What would you like to see here?
 
 Confirm Poky changes adding Epiphany are good and submit these to Yocto
 
-- Once confirmed, remove Poky copy from project
+- DONE Patches submitted to Yocto for inclusion in some future build
+- TODO Once confirmed, remove Poky copy from project
 
-Create new branch "next" and 
+- DONE At least one other person has confirmed the numbers
 
-- TODO create autotoolsTarget.bbclass<br>
+Create new branch "RefactorAndYoctoSDK" and 
+
+- TODO build Epiphany SDK in target build
+- TODO build Epiphany SDK in pokysdk build
+- TODO merge RefactorAndYoctoSDK -> yoctobuild
+
+- DONE create autotoolsTarget.bbclass<br>
  modify epiphany-elf-binutils.inc<br>
  modify epiphany-elf-gcc-common.inc<br>
  modify epiphany-elf-newlib-common.inc<br>
-- TODO create crossTarget.bbclass<br>
+- DONE create crossTarget.bbclass<br>
  modify epiphany-elf-binutils-cross.inc<br>
  modify epiphany-elf-gcc-cross.inc<br>
-- TODO create cross-canadianTarget.bbclass<br>
+- DONE create cross-canadianTarget.bbclass<br>
  modify epiphany-elf-binutils-cross-canadian.inc<br>
  modify epiphany-elf-gcc-cross-canadian.inc<br>
-- TODO for Epiphany SDK create <br>
- epiphany-elf-libgloss-crosssdk.bb<br>
- epiphany-elf-newlib-crosssdk.bb<br>
- epiphany-elf-gcc-runtime-crosssdk.bb<br>
- epiphany-elf-libgcc-crosssdk.bb<br>
-- TODO build Epiphany SDK in target build
-- TODO build Epiphany SDK in pokysdk build
+- DONE for Yocto SDK create <br>
+ epiphany-elf-libgloss-nativesdk.bb<br>
+ epiphany-elf-newlib-nativesdk.bb<br>
+ epiphany-elf-gcc-runtime-nativesdk.bb<br>
+ epiphany-elf-libgcc-nativesdk.bb<br>

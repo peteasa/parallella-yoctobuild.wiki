@@ -11,6 +11,8 @@ git submodule foreach git fetch --all
 git pull
 git submodule init
 git submodule update
+git submodule foreach git pull
+git pull
 ```
 If you have made local changes then these commands may not all work so check the output and take appropriate action.
 
