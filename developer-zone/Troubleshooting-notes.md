@@ -7,14 +7,20 @@ Sorry that you have had problems with the build.. Yocto is complex and this laye
 First try to update all the submodules to the latest.  Navigate to the parallella-yoctobuild folder and type
 
 ```bash
-git submodule foreach git fetch --all
-git pull
 git submodule init
 git submodule update
-git submodule foreach git pull
+git submodule foreach git fetch --all
+git fetch --all
 git pull
 ```
-If you have made local changes then these commands may not all work so check the output and take appropriate action.
+If you have made local changes then these commands may not all work so check the output and take appropriate action.  The first command will initialize any new submodule that have been created since the last time you took a snapshot.  The second command will update all submodule.  The third command is just to make sure.. it will fetch all new branches.  The final command will update the parallella-yoctobuild project and move the index of all submodule to the latest working version on yoctobuild branch.  If you look at the output of all the commands you will get an idea about what has changed.  The fetch commands will pull in all the changes so that you can start git gui in each submodule and get an idea about what has changed on other branches.
+
+To be safe remove the build folder (and cache) and then run prepareyoctobuild.sh to re-create the build environment.
+
+```bash
+rm -rf build_parallella
+source prepareyoctobuild.sh
+```
 
 ### Look at the output from the bitbake command
 

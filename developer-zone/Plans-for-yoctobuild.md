@@ -11,11 +11,10 @@ Confirm Poky changes adding Epiphany are good and submit these to Yocto
 
 - DONE At least one other person has confirmed the numbers
 
-Create new branch "RefactorAndYoctoSDK" and 
+TODO Create example epiphany-example project - for example hello-world
+TODO Create example project - for example a DMA tutorial
 
-- TODO build Epiphany SDK in target build
-- TODO build Epiphany SDK in pokysdk build
-- TODO merge RefactorAndYoctoSDK -> yoctobuild
+DONE Create new branch "RefactorAndYoctoSDK" and 
 
 - DONE create autotoolsTarget.bbclass<br>
  modify epiphany-elf-binutils.inc<br>
@@ -32,3 +31,6 @@ Create new branch "RefactorAndYoctoSDK" and
  epiphany-elf-newlib-nativesdk.bb<br>
  epiphany-elf-gcc-runtime-nativesdk.bb<br>
  epiphany-elf-libgcc-nativesdk.bb<br>
+- DONE build Epiphany SDK in target build
+- DONE build Epiphany SDK in pokysdk build
+- DONE merge RefactorAndYoctoSDK -> yoctobuild
