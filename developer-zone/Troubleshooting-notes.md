@@ -2,9 +2,18 @@
 
 Sorry that you have had problems with the build.. Yocto is complex and this layer is new and complex so I am not surprised.
 
+### Ensure that you have the correct build dependencies
+
+Recently I did a build on a laptop and hit problems.  After a quick search I found [Yocto Project Quick Start](http://www.yoctoproject.org/docs/latest/yocto-project-qs/yocto-project-qs.html) and ran
+
+```bash
+$ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib build-essential chrpath socat libsdl1.2-dev xterm
+```
+Notice that this pulls in gcc-multilib.  Anyway that fixed the build for me, I must have set my build machine up some time ago with all the correct dependencies so I did not see any problems till I tried on a different machine and being in a bit of a rush did not search out the latest quick start information and assumed all would be ok.  Have a good look at the [Yocto Project Quick Start](http://www.yoctoproject.org/docs/latest/yocto-project-qs/yocto-project-qs.html) and see if there is anything else that might help you.
+
 ### Update to latest
 
-First try to update all the submodules to the latest.  Navigate to the parallella-yoctobuild folder and type
+Try to update all the submodules to the latest.  Navigate to the parallella-yoctobuild folder and type
 
 ```bash
 git submodule init
@@ -15,7 +24,7 @@ git pull
 ```
 If you have made local changes then these commands may not all work so check the output and take appropriate action.  The first command will initialize any new submodule that have been created since the last time you took a snapshot.  The second command will update all submodule.  The third command is just to make sure.. it will fetch all new branches.  The final command will update the parallella-yoctobuild project and move the index of all submodule to the latest working version on yoctobuild branch.  If you look at the output of all the commands you will get an idea about what has changed.  The fetch commands will pull in all the changes so that you can start git gui in each submodule and get an idea about what has changed on other branches.
 
-To be safe remove the build folder (and cache) and then run prepareyoctobuild.sh to re-create the build environment.
+To be safe remove the build folder (and cache) and then run prepareyoctobuild.sh to re-create the build environment, then have another go with bitbake.
 
 ```bash
 rm -rf build_parallella
