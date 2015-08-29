@@ -1,4 +1,4 @@
-<sup>[[Home]] / Developers notes</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / Developers notes</sup>
 
 **Tips**
 - [Troubleshooting notes](Troubleshooting-notes)

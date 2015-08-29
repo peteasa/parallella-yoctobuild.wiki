@@ -1,4 +1,4 @@
-<sup>[[Home]] / [Developer note](Developer-note) / Where are logfiles</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / [Developer note](Developer-note) / Where are logfiles</sup>
 
 The Log files are found in the work folders for each package for example 
 

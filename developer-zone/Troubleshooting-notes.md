@@ -1,4 +1,4 @@
-<sup>[[Home]] / Troubleshooting notes</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / Troubleshooting notes</sup>
 
 Sorry that you have had problems with the build.. Yocto is complex and this layer is new and complex so I am not surprised.
 

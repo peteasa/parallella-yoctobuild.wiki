@@ -1,6 +1,8 @@
-<sup>[[Home]] / About</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / About</sup>
 
 # Aims of the project
+
+See also the [[top level project aims|https://github.com/peteasa/parallella/wiki/parallella-overview]].
 
 This project started because it was difficult to create an image for the Parallella board that had associated matching kernel source.  Yocto is an obvious choice for creating this environment, however suffers from the limitation that there is little or no support for creating the cross compiler for the target needed to build the Epiphany SDK.
 

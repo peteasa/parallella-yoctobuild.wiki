@@ -1,4 +1,4 @@
-<sup>[[Home]] / Acknowledgement and Credits</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / Acknowledgement and Credits</sup>
 
 I would like to thank all the contributors to this project and many others who have made suggestions.
 
