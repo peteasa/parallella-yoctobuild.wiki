@@ -5,6 +5,7 @@
 This project is an attempt to create an easy to use Linux build environment for the [Parallella board](https://www.parallella.org/).
 
 ### Navigation
+
 | The Yocto Project | Troubleshooting notes | Developer notes | meta-exotic | Instructions for <br>contributors |
 |:---:|:---:|:---:|:---:|
 | [[images/nuvola/source_py.png]] | [[images/nuvola/core.png]] | [[images/nuvola/package_development.png]] | [[images/nuvola/source_py.png]] | [[images/nuvola/readme.png]] |
