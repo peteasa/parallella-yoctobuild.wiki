@@ -4,7 +4,7 @@
 - [Troubleshooting notes](Troubleshooting-notes)
 
 **How it works**
-- [Build sequence](Build-sequence)
+- [Basic Syntax](Basic-syntax)
 - [Logfiles](Where-are-logfiles)
 
 **How to get involved**

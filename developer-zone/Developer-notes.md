@@ -2,14 +2,13 @@
 
 **Tips**
 - [Troubleshooting notes](Troubleshooting-notes)
-- TODO SD Card creation
-- TODO Configure Web Server for distribution
-- TODO smart user guide
+- [Create SD card](https://github.com/peteasa/parallella/wiki/Create-SD-card)
+- [Create distribution and Smart user guide](https://github.com/peteasa/parallella/wiki/Smart-update)
 - TODO short term - Building with the Epiphany SDK shell scripts
 - TODO Epiphany application Yocto friendly makefile and example layer for Yocto - suggest Epiphany hello world example is a good choice
 
 **How it works**
-- TODO [Build sequence](Build-sequence)
+- [Basic syntax](Basic-syntax)
 - [Logfiles](Where-are-logfiles)
 
 **How to get involved**

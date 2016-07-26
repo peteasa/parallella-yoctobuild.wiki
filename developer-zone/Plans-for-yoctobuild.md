@@ -1,4 +1,4 @@
-<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / [Developers notes](Developers-notes) / How to get involved / Plans</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / [Developers notes](Developers-notes) / Plans</sup>
 
 What would you like to see here?
 
