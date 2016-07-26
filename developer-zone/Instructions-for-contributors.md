@@ -1,4 +1,4 @@
-<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / [Developer note](Developer-note) / Instructions for contributors</sup>
+<sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / [Developer notes](Developer-notes) / Instructions for contributors</sup>
 
 Wow! You want to help? That's great!
 
