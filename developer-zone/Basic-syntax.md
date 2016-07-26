@@ -1,11 +1,11 @@
 <sup>[[Home|https://github.com/peteasa/parallella/wiki/Home]] / [[parallella-yoctobuild|Home]] / [[Developer notes|Developer-notes]] / Basic syntax</sup>
 
-**Basic syntax** - http://www.yoctoproject.org/docs/current/bitbake-user-manual/bitbake-user-manual.html#basic-syntax - variables +=, .=, =. etc <br>
-**Variables** https://devmanual.gentoo.org/ebuild-writing/variables/index.html - ${PN} etc <br>
-**RDEPEND** https://devmanual.gentoo.org/eclass-reference/ebuild/index.html - run time dependencies<br>
-**Cookbooks** https://wiki.yoctoproject.org/wiki/Cookbook:Appliance:Startup_Scripts<br>
-**Style Guide** http://openembedded.org/wiki/Styleguide
-**Creating layers** https://ukwycgit01/wiki/index.php/Yocto_HowTo
+- **Basic syntax** - http://www.yoctoproject.org/docs/current/bitbake-user-manual/bitbake-user-manual.html#basic-syntax - variables +=, .=, =. etc <br>
+- **Variables** https://devmanual.gentoo.org/ebuild-writing/variables/index.html - ${PN} etc <br>
+ - **RDEPEND** https://devmanual.gentoo.org/eclass-reference/ebuild/index.html - run time dependencies<br>
+- **Cookbooks** https://wiki.yoctoproject.org/wiki/Cookbook:Appliance:Startup_Scripts<br>
+- **Style Guide** http://openembedded.org/wiki/Styleguide
+- **Creating layers** https://ukwycgit01/wiki/index.php/Yocto_HowTo
 
 ####Scope
 
@@ -18,8 +18,8 @@ Recipe can inherit from a class http://www.yoctoproject.org/docs/current/bitbake
 
 ####Basics
 
-Machine ([MACHINE_FEATURES](http://www.yoctoproject.org/docs/current/ref-manual/ref-manual.html#var-MACHINE_FEATURES)) - available in the file system of the target
-Distribution ([DISTRO_FEATURES](http://www.yoctoproject.org/docs/current/ref-manual/ref-manual.html#var-DISTRO_FEATURES)) - available and configured in the distribution
+Machine ([MACHINE_FEATURES](http://www.yoctoproject.org/docs/current/ref-manual/ref-manual.html#var-MACHINE_FEATURES)) - available in the file system of the target<br>
+Distribution ([DISTRO_FEATURES](http://www.yoctoproject.org/docs/current/ref-manual/ref-manual.html#var-DISTRO_FEATURES)) - available and configured in the distribution<br>
 
 ####Overrides
 
