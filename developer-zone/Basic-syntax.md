@@ -5,7 +5,7 @@
  - RDEPEND https://devmanual.gentoo.org/eclass-reference/ebuild/index.html - run time dependencies<br>
 - **Cookbooks** https://wiki.yoctoproject.org/wiki/Cookbook:Appliance:Startup_Scripts<br>
 - **Style Guide** http://openembedded.org/wiki/Styleguide
-- **Creating layers** https://ukwycgit01/wiki/index.php/Yocto_HowTo
+- **Creating layers** http://www.openembedded.org/wiki/Creating_a_new_Layer
 
 ####Scope
 

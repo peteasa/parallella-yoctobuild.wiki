@@ -11,9 +11,15 @@ $ sudo apt-get install gawk wget git-core diffstat unzip texinfo gcc-multilib bu
 ```
 Notice that this pulls in gcc-multilib.  Anyway that fixed the build for me, I must have set my build machine up some time ago with all the correct dependencies so I did not see any problems till I tried on a different machine and being in a bit of a rush did not search out the latest quick start information and assumed all would be ok.  Have a good look at the [Yocto Project Quick Start](http://www.yoctoproject.org/docs/latest/yocto-project-qs/yocto-project-qs.html) and see if there is anything else that might help you.
 
+### Are you on the right branch?
+
+The branch that I tend to use most, at the moment, is **elink-redesign**. Every now and then you will see from the git history that I update **parallella-elink-redesign** with changes from **elink-redesign** and very occasionally (only in [parallella-yoctobuild](https://github.com/peteasa/parallella-yoctobuild/wiki)), I update **yoctobuild**.
+
+In theory **parallella-elink-redesign** will be identical to **elink-redesign** with the exception of the presence of absence of [meta-example](https://github.com/peteasa/meta-example).  In **elink-redesign** the folder parallella/parallella-yoctobuild/meta-example is excluded from updates by the .gitignore file.  You can copy the contents of meta-example into any of the folders parallella/parallella-yoctobuild/meta-mywork, meta-project, meta-projects, meta-test that are also in the .gitignore file and then make your own overrides to modify the yocto build and still keep up to date with the changes that I provide.  See the instructions in the README file in [meta-example](https://github.com/peteasa/meta-example).
+
 ### Update to latest
 
-Try to update all the submodules to the latest.  Navigate to the parallella-yoctobuild folder and type
+Try to update all the submodules to the latest.  Navigate to the parallella-yoctobuild folder, make sure you are on the branch that you want, and type
 
 ```bash
 git submodule init
