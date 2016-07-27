@@ -7,12 +7,19 @@ What would you like to see here?
 Confirm Poky changes adding Epiphany are good and submit these to Yocto
 
 - DONE Patches submitted to Yocto for inclusion in some future build
-- TODO Once confirmed, remove Poky copy from project
+- INPROGRESS Once confirmed, remove Poky copy from project
 
 - DONE At least one other person has confirmed the numbers
 
 TODO Create example epiphany-example project - for example hello-world
 TODO Create example project - for example a DMA tutorial
+
+Make as much as possible of the Epiphany gcc build generic and submit new layer to Yocto
+
+- DONE Prove meta-epiphany gcc and elib on target and in SDK
+- DONE Split generic parts into meta-exotic
+- DONE Submit meta-exotic and meta-epiphany to Yocto project as new layers
+- TODO Create meta-avr or some other layer and prove meta-exotic with a second CPU
 
 DONE Create new branch "RefactorAndYoctoSDK" and 
 
