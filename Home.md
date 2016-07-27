@@ -9,7 +9,7 @@ One choice that has been made with this project is to build the Epiphany SDK ([l
 Three branches are significant in this repository:
 
 1. [elink-redesign branch](https://github.com/peteasa/parallella-yoctobuild/tree/elink-redesign) - latest working version using whatever it takes, perhaps using my build of the oh fpga
-2. [parallella-elink-redesign branch](https://github.com/peteasa/parallella-yoctobuild/tree/parallella-elink-redesign) - adds a demonstration of how to add a new layer (meta-example) to modify the Yocto build
+2. [parallella-elink-redesign branch](https://github.com/peteasa/parallella-yoctobuild/tree/parallella-elink-redesign) - adds a demonstration of how to add a new layer ([meta-example](https://github.com/peteasa/meta-example)) to modify the Yocto build
 3. [yoctobuild](https://github.com/peteasa/parallella-yoctobuild/tree/yoctobuild) - (now rather dated) latest working version using official release of the fpga
 
 The top level repository is [parallella](https://github.com/peteasa/parallella/wiki). I realise there is a lot to take in with this project so I have create a [Getting Started Guide](https://github.com/peteasa/parallella/wiki/Getting-started) and [Quick Start](https://github.com/peteasa/parallella/wiki/Quick-start) list of instructions.  [Feedback is always welcome](https://parallella.org/forums/viewtopic.php?f=49&t=3180), or if there is a specific issue with one of the repositories please create a new Issue on github.
