@@ -8,7 +8,7 @@ It helps if you have a [Parallella board](https://www.parallella.org/board/) to 
 
 parallella is the main super project for this project, as the name suggests it pulls together all things to do with development activities for the parallella board [Feedback is always welcome](https://parallella.org/forums/viewtopic.php?f=49&t=3180).
 
-parallella-fpga is the part of this super project that handles the creation of the xilinx zc7010 / zc7020 fpga bit bin file from a simple make command.
+parallella-fpga is the part of this super project that handles the creation of the xilinx zc7010 / zc7020 fpga bit bin file from a simple make command.  So any board that uses the xilinx zynq chip could be of use.
 
 parallella-yoctobuild is the part of this super project that handles Linux distribution build, again it helps if you have a parallella board! 
 
