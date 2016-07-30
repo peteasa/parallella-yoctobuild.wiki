@@ -4,9 +4,11 @@ Wow! You want to help? That's great!
 
 This is how I started: [Contributing to open source](https://guides.github.com/activities/contributing-to-open-source/)
 
-It helps if you have a [Parallella board](https://www.parallella.org/get-started/) to work with but it all depends what you want to help with!
+It helps if you have a [Parallella board](https://www.parallella.org/board/) to work with but it all depends what you want to help with!
 
 parallella is the main super project for this project, as the name suggests it pulls together all things to do with development activities for the parallella board [Feedback is always welcome](https://parallella.org/forums/viewtopic.php?f=49&t=3180).
+
+parallella-fpga is the part of this super project that handles the creation of the xilinx zc7010 / zc7020 fpga bit bin file from a simple make command.
 
 parallella-yoctobuild is the part of this super project that handles Linux distribution build, again it helps if you have a parallella board! 
 
